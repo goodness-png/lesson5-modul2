@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #343C56;
+    
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+li{
+    background-color: red;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+.wrapper{
+    margin-top: 160px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.btn{
+margin: 1000px auto;
+}
